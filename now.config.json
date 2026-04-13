@@ -1,0 +1,6 @@
+{
+  "scope": "x_undul_brunch_app",
+  "scopeId": "3013096f9f484f1056f96dd81224abd7",
+  "name": "Brunch App",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
